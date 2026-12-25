@@ -1,0 +1,1 @@
+Reads allowed port definitions from a TOML config, extracts active UFW rules, and prints deterministically sorted plain text lines.
