@@ -1,0 +1,6 @@
+# william-k-james/ufw-rule-export
+.env.*.local
+.direnv/
+.idea/
+*.tar.gz
+.env
